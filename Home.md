@@ -5,4 +5,4 @@ I liked everything about this theme except that I like using Obsidian's sidebars
 
 Here's how mine looks now with those few tweaks. Not as clean as the o.g., but I find it works better for my flow.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/HtHUM89"  ><a href="//imgur.com/a/HtHUM89">My Obsidian Vault</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://i.imgur.com/mmesnEe.jpeg)
